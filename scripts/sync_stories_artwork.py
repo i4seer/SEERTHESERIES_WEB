@@ -16,11 +16,16 @@ def version(p):
 def export(source):
     books=json.loads((ROOT/'data/books.json').read_text(encoding='utf-8'))
     tree=ast.parse((source/'config.py').read_text(encoding='utf-8'))
-    nodes=sorted([(n.lineno,ast.literal_eval(v)) for n in ast.walk(tree) if isinstance(n,ast.Dict) for k,v in zip(n.keys,n.values) if isinstance(k,ast.Constant) and k.value=='cover_design'])
-    designs=[d for _,d in nodes];assert len(designs)==len(books)==20
+    source_books=next(n.value for n in tree.body if isinstance(n,ast.Assign)
+        and any(isinstance(t,ast.Name) and t.id=='BOOKS' for t in n.targets))
+    designs={}
+    for key,node in zip(source_books.keys,source_books.values):
+        fields={ast.literal_eval(k):v for k,v in zip(node.keys,node.values)}
+        designs[ast.literal_eval(key)]=ast.literal_eval(fields['cover_design'])
     for folder in ('covers','scenes','fonts'):(ROOT/'assets'/folder).mkdir(exist_ok=True)
     records=[]
-    for b,design in zip(books,designs):
+    for b in books:
+        design=designs[f'book{b["number"]:02}']
         directory=source/f'book{b["number"]:02}'
         front=directory/'images-print/cover-front.png';art=directory/'images-print/background-concept-03-master.png'
         image=Image.open(front).convert('RGB');image.thumbnail((1280,2048),Image.Resampling.LANCZOS)
@@ -33,10 +38,15 @@ def export(source):
         if b['number']==1:scene.save(ROOT/'assets/hero-river.webp',quality=90,method=6)
         cp=(directory/'images-print/cover-copy.txt').read_text(encoding='utf-8-sig')
         b['copy']=dict((k.strip(),v.strip()) for k,v in re.findall(r'## ([^\n]+)\n(.*?)(?=\n## |\Z)',cp,re.S))
+        b['source_copy']=(directory/'images-print/cover-copy.txt').relative_to(source).as_posix()
+        metadata=directory/'build-metadata.json'
+        if metadata.is_file():b['pages']=json.loads(metadata.read_text(encoding='utf-8'))['print']['pages']
         b.pop('source_crop',None)
         records.append({'number':b['number'],'slug':b['slug'],'cover':b['cover'],'size':b['size'],'artwork':b['artwork'],
             'source_cover':front.relative_to(source).as_posix(),'source_cover_sha256':digest(front),
-            'source_art':art.relative_to(source).as_posix(),'source_art_sha256':digest(art),'accent':b['accent'],'font':design['font']})
+            'source_art':art.relative_to(source).as_posix(),'source_art_sha256':digest(art),
+            'source_copy':b['source_copy'],'source_copy_sha256':digest(directory/'images-print/cover-copy.txt'),
+            'accent':b['accent'],'font':design['font']})
         print(f'Synced story {b["number"]:02}',flush=True)
     for name in ('AlfaSlabOne-Regular','Charter-Bold','Charter-Regular','Charter-Italic','EBGaramond-Bold'):
         font=TTFont(source/f'fonts/{name}.ttf');font.flavor='woff';font.save(ROOT/f'assets/fonts/{name}.woff')
@@ -46,7 +56,20 @@ def export(source):
         if src.exists():
             im=Image.open(src);im.thumbnail((1000,1000));im.save(ROOT/f'assets/{name}.webp',quality=90,method=6)
     (ROOT/'data/books.json').write_text(json.dumps(books,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (ROOT/'data/stories-artwork.json').write_text(json.dumps({'source':str(source),'books':records},indent=2)+'\n',encoding='utf-8')
+    (ROOT/'data/stories-artwork.json').write_text(json.dumps({'source':str(source),'refreshed_on':'2026-11-30','books':records},indent=2)+'\n',encoding='utf-8')
+    registry=ROOT/'data/seer-collections.json'
+    if registry.is_file():
+        data=json.loads(registry.read_text(encoding='utf-8'))
+        current=next(s for s in data['collections'] if s['slug']=='seer-stories')
+        selected=next(b for b in books if b['title']==current['cover_title'])
+        shutil.copyfile(ROOT/selected['artwork'].lstrip('/'),ROOT/current['image'].lstrip('/'))
+        with Image.open(ROOT/current['image'].lstrip('/')) as image:
+            current['width'],current['height']=image.size
+        with Image.open(ROOT/selected['cover'].lstrip('/')) as image:
+            size=(400,round(image.height*400/image.width))
+            image.resize(size,Image.Resampling.LANCZOS).save(ROOT/current['cover'].lstrip('/'),quality=90,method=6)
+            current['cover_width'],current['cover_height']=size
+        registry.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     return books
 
 def refresh_pages():
@@ -54,7 +77,7 @@ def refresh_pages():
     if not (ROOT/'data/stories-artwork.json').exists():return
     for css in (ROOT/'assets/site.css',ROOT/'assets/stories-cover-theme.css'):
         raw=css.read_text(encoding='utf-8');raw=re.sub(r'(/assets/[\w/.-]+\.(?:webp|woff))(?:\?v=[\w]+)?',lambda m:version(m[1]) if (ROOT/m[1].lstrip('/')).exists() else m[0],raw);css.write_text(raw,encoding='utf-8')
-    development='<aside class="development-notice"><p class="eyebrow">The collection continues</p><h2>More stories in development.</h2><p>New settings, new lives, and more questions worth following. Find publication updates and work in progress on the News page.</p><a class="text-link" href="/news/">From the writing desk →</a></aside>'
+    development='<aside class="development-notice" id="in-development"><p class="eyebrow">The collection continues</p><h2>More stories in development.</h2><p>New settings, new lives, and more questions worth following. Find publication updates and work in progress on the News page.</p><a class="text-link" href="/news/">From the writing desk →</a></aside>'
     for p in ROOT.rglob('*.html'):
         if '.runtime' in p.parts:continue
         s=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser')
@@ -81,7 +104,7 @@ def refresh_pages():
             grid=s.select_one('.catalog-grid')
             if grid and not grid.find_next_sibling(class_='development-notice'):grid.insert_after(BeautifulSoup(development,'html.parser'))
             intro=s.select_one('.subhero .lede')
-            if intro:intro.string='Seven published novels. Seven places to begin. Every book brings its own cast and a complete story. Read in any order.'
+            if intro:intro.string=f'{sum(b["status"]=="published" for b in books)} published novels. Every book brings its own cast and a complete story. Read in any order.'
         b=by_slug.get(p.parent.name)
         if b:
             banner=s.select_one('.subhero')

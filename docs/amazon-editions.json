@@ -1,59 +1,92 @@
 {
-  "verified_on": "2026-10-22",
-  "source": "Existing verified editions for The River Run and The County Fair, plus five user-supplied Amazon product pages with their matching Kindle/paperback format selectors followed in the browser.",
+  "verified_on": "2026-11-30",
+  "source": "Checked both supplied Amazon series views in the browser. Kindle lists eight titles with Buy now buttons. The selected paperback view has Add to cart for the first seven; its The Future Knows entry and See all buying options link both point to the Kindle ASIN B0HRPFPGXT. No purchase performed.",
   "books": [
     {
       "title": "The River Run",
       "kindle": "https://www.amazon.com/dp/B0HJVTL8ZJ",
       "paperback": "https://www.amazon.com/dp/B0HJW5W21T",
-      "verification": "Kindle: Buy now with 1-Click; paperback: In Stock. Product titles match The River Run."
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 1,
+      "slug": "the-river-run",
+      "verified_on": "2026-11-30"
     },
     {
       "title": "The County Fair",
       "kindle": "https://www.amazon.com/dp/B0HKC7HDKW",
       "paperback": "https://www.amazon.com/dp/B0HKDPV7PC",
-      "verification": "Kindle: Buy now with 1-Click; paperback: In Stock. Product titles match The County Fair."
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 2,
+      "slug": "the-county-fair",
+      "verified_on": "2026-11-30"
     },
     {
       "title": "The Winter Mail",
       "kindle": "https://www.amazon.com/dp/B0HKW9WCCT",
       "paperback": "https://www.amazon.com/dp/B0HKVWV2BM",
       "supplied_url": "https://www.amazon.com/dp/B0HKVWV2BM",
-      "verified_on": "2026-10-22",
-      "verification": "Opened the supplied Amazon product page, matched its title, and followed the visible format selector to the other edition. Kindle displayed Buy now with 1-Click; paperback displayed In Stock and Buy Now. No purchase performed."
+      "verified_on": "2026-11-30",
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 3,
+      "slug": "the-winter-mail"
     },
     {
       "title": "The Flood Line",
       "kindle": "https://www.amazon.com/dp/B0HLSS4GQW",
       "paperback": "https://www.amazon.com/dp/B0HLSSG393",
       "supplied_url": "https://www.amazon.com/dp/B0HLSSG393",
-      "verified_on": "2026-10-22",
-      "verification": "Opened the supplied Amazon product page, matched its title, and followed the visible format selector to the other edition. Kindle displayed Buy now with 1-Click; paperback displayed In Stock and Buy Now. No purchase performed."
+      "verified_on": "2026-11-30",
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 4,
+      "slug": "the-flood-line"
     },
     {
       "title": "The Locksmith",
       "kindle": "https://www.amazon.com/dp/B0HLSYQP3W",
       "paperback": "https://www.amazon.com/dp/B0HLT38716",
       "supplied_url": "https://www.amazon.com/dp/B0HLT38716",
-      "verified_on": "2026-10-22",
-      "verification": "Opened the supplied Amazon product page, matched its title, and followed the visible format selector to the other edition. Kindle displayed Buy now with 1-Click; paperback displayed In Stock and Buy Now. No purchase performed."
+      "verified_on": "2026-11-30",
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 5,
+      "slug": "the-locksmith"
     },
     {
       "title": "The Night Clerk",
       "kindle": "https://www.amazon.com/dp/B0HNDG9T75",
       "paperback": "https://www.amazon.com/dp/B0HNTNMT79",
       "supplied_url": "https://www.amazon.com/dp/B0HNTNMT79",
-      "verified_on": "2026-10-22",
-      "verification": "Opened the supplied Amazon product page, matched its title, and followed the visible format selector to the other edition. Kindle displayed Buy now with 1-Click; paperback displayed In Stock and Buy Now. No purchase performed."
+      "verified_on": "2026-11-30",
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 6,
+      "slug": "the-night-clerk"
     },
     {
       "title": "The Inspection",
       "kindle": "https://www.amazon.com/dp/B0H3G62Y88",
       "paperback": "https://www.amazon.com/dp/B0HNWC4H3P",
       "supplied_url": "https://www.amazon.com/dp/B0H3G62Y88",
-      "verified_on": "2026-10-22",
-      "verification": "Opened the supplied Amazon product page, matched its title, and followed the visible format selector to the other edition. Kindle displayed Buy now with 1-Click; paperback displayed In Stock and Buy Now. No purchase performed."
+      "verified_on": "2026-11-30",
+      "verification": "Kindle series view shows Buy now; selected paperback series view shows Add to cart for this title. Edition links match the previously saved ASINs.",
+      "number": 7,
+      "slug": "the-inspection"
+    },
+    {
+      "number": 22,
+      "slug": "the-future-knows",
+      "title": "The Future Knows",
+      "kindle": "https://www.amazon.com/dp/B0HRPFPGXT",
+      "paperback": null,
+      "verified_on": "2026-11-30",
+      "verification": "Kindle series lists the title with a Buy now button. Paperback series links the title and See all buying options to the same Kindle ASIN; no paperback edition link is exposed."
     }
   ],
-  "availability_note": "Seven published novels have verified Kindle and paperback links. Other titles retain their existing review, outlined, or planned status. Kindle links open the Amazon eBook edition; no separate EPUB download or retailer URL was supplied or invented."
+  "availability_note": "Eight published novels have verified Kindle links. Seven also have verified paperback links. The Future Knows paperback is not confirmed in the supplied listings, so no paperback URL is added. Remaining titles retain their existing review, outlined, or planned states.",
+  "series_links": {
+    "kindle": "https://www.amazon.com/dp/B0HMKZJMRL?binding=kindle_edition",
+    "paperback": "https://www.amazon.com/dp/B0HMKZJMRL?binding=paperback"
+  },
+  "edition_counts": {
+    "kindle": 8,
+    "paperback": 7
+  }
 }
