@@ -81,6 +81,8 @@ def refresh_pages():
     for p in ROOT.rglob('*.html'):
         if '.runtime' in p.parts:continue
         s=BeautifulSoup(p.read_text(encoding='utf-8'),'html.parser')
+        # Redirect documents have no local artwork or site chrome to refresh.
+        if s.find('meta',attrs={'http-equiv':re.compile('^refresh$',re.I)}):continue
         if not s.select_one('link[data-stories-theme]'):
             link=s.new_tag('link',rel='stylesheet',href='/assets/stories-cover-theme.css');link['data-stories-theme']='';s.select_one('link[href*="/assets/site.css"]').insert_after(link)
         for a in s.select('a[href*="/books/?"]'):a['href']='/books/'
