@@ -1,7 +1,8 @@
 """Refresh website artwork from C:/SeerPress without rebuilding books or changing reader copy.
 
 Run python scripts/refresh_covers.py. Requires Pillow. Optional --source overrides
-the book folder. Existing artwork is retained when no new source export exists.
+the book folder. Use --books 4 5 to refresh only those book numbers.
+Existing artwork is retained when no new source export exists.
 """
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -39,15 +40,19 @@ def find_front(folder):
     # A newer export wins over retained filenames from the previous slug format.
     return max(candidates,key=lambda p:p.stat().st_mtime_ns)
 
-def refresh(root,source=None):
+def refresh(root,source=None,book_numbers=None):
     root=Path(root);folder,primary,series=PROJECTS[root.name]
     source=Path(source) if source else Path('C:/SeerPress')/folder
     documents={p:load(p) for p in [*sorted((root/'data').glob('*.json')),*sorted((root/'docs').glob('*.json'))] if p.name!='cover-refresh.json'}
     if (root/'publication-sources.json').exists():documents[root/'publication-sources.json']=load(root/'publication-sources.json')
     catalog=documents[root/primary];books=catalog if isinstance(catalog,list) else catalog['books']
     by_number={b['number']:b for b in books}
+    requested=set(book_numbers) if book_numbers is not None else None
+    if requested is not None and requested-set(by_number):
+        raise ValueError(f'Unknown book numbers: {sorted(requested-set(by_number))}')
     inputs={};retained=[]
     for number,book in by_number.items():
+        if requested is not None and number not in requested:continue
         directory=source/f'book{number:02}';front=find_front(directory);scene=directory/'images-print/background.png'
         if not front and not scene.exists():retained.append(number);continue
         if not front or not scene.is_file():raise ValueError(f'{directory}: incomplete cover/background export')
@@ -186,8 +191,10 @@ def refresh(root,source=None):
 
     # Refresh only file versions and image geometry. Reader copy, links and page layout stay intact.
     pattern=re.compile(r'(?P<path>/(?:assets|images)/[^\s\"\'<>?(),]+\.(?:webp|jpg|jpeg|png|css|js|svg|woff2?|ttf)|/style\.css|/site\.js|/site\.webmanifest)(?:\?v=[A-Za-z0-9_-]+)?')
+    dependent_assets=set(targets)
     def version(match):
         asset=root/match['path'].lstrip('/')
+        if requested is not None and asset not in dependent_assets:return match[0]
         if not asset.is_file():return match[0]
         raw=asset.read_bytes()
         if asset.suffix in {'.css','.js','.svg','.webmanifest'}:raw=raw.replace(b'\r\n',b'\n')
@@ -207,13 +214,23 @@ def refresh(root,source=None):
                     else:tag=tag[:-1]+f' {key}="{val}">'
                 return tag
             text=re.sub(r'<img\b[^>]*>',dimensions,text)
-        if text!=old:path.write_text(text,encoding='utf-8',newline='\n')
+        if text!=old:
+            path.write_text(text,encoding='utf-8',newline='\n')
+            if path.suffix in {'.css','.webmanifest'}:dependent_assets.add(path)
     # Saved Frights URLs carry cache versions; keep those data URLs consistent too.
     for path in documents:
         old=path.read_text(encoding='utf-8');new=pattern.sub(lambda m:version(m) if '?v=' in m[0] else m[0],old)
         if new!=old:path.write_text(new,encoding='utf-8',newline='\n')
     report={'refreshed_at':datetime.now().astimezone().isoformat(),'source':str(source),'series':series,
             'updated_books':sorted(inputs),'retained_books_without_new_exports':retained,'assets':outputs}
+    if requested is not None:
+        previous=root/'data/cover-refresh.json'
+        prior=load(previous).get('assets',[]) if previous.exists() else []
+        merged={item['asset']:item for item in prior}
+        merged.update({item['asset']:item for item in outputs})
+        report['assets']=list(merged.values())
+        report['requested_books']=sorted(requested)
+        report['updated_assets']=[item['asset'] for item in outputs]
     save(root/'data/cover-refresh.json',report)
     for item in outputs:assert sha(root/item['asset'])==item['sha256']
     print(f'{root.name}: refreshed {len(inputs)} books and {len(outputs)} image exports; retained {len(retained)} books without new source exports.',flush=True)
@@ -221,4 +238,6 @@ def refresh(root,source=None):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--source',type=Path)
-    refresh(Path(__file__).resolve().parents[1],parser.parse_args().source)
+    parser.add_argument('--books',type=int,nargs='+',help='Refresh only the specified book numbers')
+    args=parser.parse_args()
+    refresh(Path(__file__).resolve().parents[1],args.source,args.books)

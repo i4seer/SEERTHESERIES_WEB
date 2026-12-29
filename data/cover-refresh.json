@@ -1,32 +1,12 @@
 {
-  "refreshed_at": "2026-12-29T10:09:02.764926-05:00",
+  "refreshed_at": "2026-12-29T13:08:15.358032-05:00",
   "source": "C:\\SeerPress\\SEERSTORIES",
   "series": "seer-stories",
   "updated_books": [
-    1,
-    2,
-    3,
-    4,
-    5,
     6,
-    7,
-    8
+    7
   ],
-  "retained_books_without_new_exports": [
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    22
-  ],
+  "retained_books_without_new_exports": [],
   "assets": [
     {
       "book": 2,
@@ -56,9 +36,9 @@
       "book": 4,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book04\\kdp-export\\the-flood-line-cover-front.jpg",
-      "source_sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "source_sha256": "4abbadcbc7912a0ba0e208071a8132d70e5bf562c52243f00d261e7d0486014e",
       "asset": "assets/covers/the-flood-line.jpg",
-      "sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "sha256": "4abbadcbc7912a0ba0e208071a8132d70e5bf562c52243f00d261e7d0486014e",
       "size": [
         1600,
         2470
@@ -68,9 +48,9 @@
       "book": 4,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book04\\kdp-export\\the-flood-line-cover-front.jpg",
-      "source_sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "source_sha256": "4abbadcbc7912a0ba0e208071a8132d70e5bf562c52243f00d261e7d0486014e",
       "asset": "assets/covers/the-flood-line.webp",
-      "sha256": "f65cd8c1823dcb33292be7800e23dde7bf7c7dcb3d86d18dfe4e9ba9f56603a7",
+      "sha256": "fb412af107aa0b173c5d8c8315aeece8203bf4b1e3efd4478a3a34aee57e6cb9",
       "size": [
         1280,
         1976
@@ -80,9 +60,9 @@
       "book": 7,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book07\\kdp-export\\the-inspection-cover-front.jpg",
-      "source_sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "source_sha256": "f586903a18a4ed0310d6f64e39d0bb1727ec5e7996632256f8010ad6ca84d97e",
       "asset": "assets/covers/the-inspection.jpg",
-      "sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "sha256": "f586903a18a4ed0310d6f64e39d0bb1727ec5e7996632256f8010ad6ca84d97e",
       "size": [
         1600,
         2470
@@ -92,9 +72,9 @@
       "book": 7,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book07\\kdp-export\\the-inspection-cover-front.jpg",
-      "source_sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "source_sha256": "f586903a18a4ed0310d6f64e39d0bb1727ec5e7996632256f8010ad6ca84d97e",
       "asset": "assets/covers/the-inspection.webp",
-      "sha256": "fa4b56af551c9d222716899b96dd25a0c1aeb11f5db1fe44c7762dd401a22aca",
+      "sha256": "54f2c97d4da3a0587d3fd9d5bdb1bfb9da1688bdb8591fe1e3188c6644d3a28c",
       "size": [
         1280,
         1976
@@ -128,9 +108,9 @@
       "book": 5,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book05\\kdp-export\\the-locksmith-cover-front.jpg",
-      "source_sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "source_sha256": "e5e596b1a187ebf006eaa4e32eb8a3a345d0222581e61cad6c0c1ca99ad6a85f",
       "asset": "assets/covers/the-locksmith.jpg",
-      "sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "sha256": "e5e596b1a187ebf006eaa4e32eb8a3a345d0222581e61cad6c0c1ca99ad6a85f",
       "size": [
         1600,
         2470
@@ -140,9 +120,9 @@
       "book": 5,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book05\\kdp-export\\the-locksmith-cover-front.jpg",
-      "source_sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "source_sha256": "e5e596b1a187ebf006eaa4e32eb8a3a345d0222581e61cad6c0c1ca99ad6a85f",
       "asset": "assets/covers/the-locksmith.webp",
-      "sha256": "8e27306dbaa641bce26a531777751c0fce0796cd5e91381860e913e75673d39d",
+      "sha256": "722ad160065874a4662ec6bc2f208fa30fa8569ce531a5d5617ad237a85f5335",
       "size": [
         1280,
         1976
@@ -152,9 +132,9 @@
       "book": 6,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book06\\kdp-export\\the-night-clerk-cover-front.jpg",
-      "source_sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "source_sha256": "0be1dfd2feb60f251220353d27c3c9f83d31be765f2ea06640fd9f79536d9b43",
       "asset": "assets/covers/the-night-clerk.jpg",
-      "sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "sha256": "0be1dfd2feb60f251220353d27c3c9f83d31be765f2ea06640fd9f79536d9b43",
       "size": [
         1600,
         2470
@@ -164,9 +144,9 @@
       "book": 6,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book06\\kdp-export\\the-night-clerk-cover-front.jpg",
-      "source_sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "source_sha256": "0be1dfd2feb60f251220353d27c3c9f83d31be765f2ea06640fd9f79536d9b43",
       "asset": "assets/covers/the-night-clerk.webp",
-      "sha256": "d624a36f7e62d705a53b55c9fa788a3f7417e2b4e06fe7c92494d9ee47393d51",
+      "sha256": "657462991e22dd79aca65d864980b6af79908c874db7128e46a06e12e3aef5f5",
       "size": [
         1280,
         1976
@@ -200,9 +180,9 @@
       "book": 3,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book03\\kdp-export\\the-winter-mail-cover-front.jpg",
-      "source_sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "source_sha256": "ca2b5977fcedbc6bf1dc9ca50edb9ca17b17da5a81f783b0a03ddd9d259e1253",
       "asset": "assets/covers/the-winter-mail.jpg",
-      "sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "sha256": "ca2b5977fcedbc6bf1dc9ca50edb9ca17b17da5a81f783b0a03ddd9d259e1253",
       "size": [
         1600,
         2470
@@ -212,9 +192,9 @@
       "book": 3,
       "kind": "cover",
       "source": "C:\\SeerPress\\SEERSTORIES\\book03\\kdp-export\\the-winter-mail-cover-front.jpg",
-      "source_sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "source_sha256": "ca2b5977fcedbc6bf1dc9ca50edb9ca17b17da5a81f783b0a03ddd9d259e1253",
       "asset": "assets/covers/the-winter-mail.webp",
-      "sha256": "5f14db10316e12b59b0753841d74397e75c9895f7ebd8b2a842a55fe3c69025b",
+      "sha256": "2729f8c26ab2a62863bc69475afb54c357d4e8ada1c9cd17bb6cadc5b58524d8",
       "size": [
         1280,
         1976
@@ -296,9 +276,9 @@
       "book": 6,
       "kind": "scene",
       "source": "C:\\SeerPress\\SEERSTORIES\\book06\\images-print\\background.png",
-      "source_sha256": "58a88ce5d0ffb8f3b777b6e8cf523c5419eb63ad6a79ba5a770ea47830259b7c",
+      "source_sha256": "9a5652a3cddad8d3ab0d5bcc0b3c5c08d4a655d63eb63b04a42de84920ac320b",
       "asset": "assets/scenes/the-night-clerk.webp",
-      "sha256": "828da3fa0f6d8979d2a9bda8b8a52eeed6158c766b3330f4a8d7f1453ca518aa",
+      "sha256": "798c5d88f7f7e3e6359a36acd39c42fd89f017e03250dc5e13d1032686e804e7",
       "size": [
         1600,
         1000
@@ -364,5 +344,17 @@
         1000
       ]
     }
+  ],
+  "requested_books": [
+    6,
+    7
+  ],
+  "updated_assets": [
+    "assets/covers/the-inspection.jpg",
+    "assets/covers/the-inspection.webp",
+    "assets/covers/the-night-clerk.jpg",
+    "assets/covers/the-night-clerk.webp",
+    "assets/scenes/the-inspection.webp",
+    "assets/scenes/the-night-clerk.webp"
   ]
 }
