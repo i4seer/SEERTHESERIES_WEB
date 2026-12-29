@@ -6,7 +6,7 @@
     "cover": "/assets/covers/the-river-run.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "A Missing Case. A Missing Man. One Family's Truth.",
@@ -17,7 +17,7 @@
       "BACK CLOSING": "Some loads have to be counted twice."
     },
     "pages": 276,
-    "source_art": "book01/images-print/cover-front.png",
+    "source_art": "book01/kdp-export/the-river-run-cover-front.jpg",
     "source_copy": "book01/images-print/cover-copy.txt",
     "group": "historical",
     "kindle": "https://www.amazon.com/dp/B0HJVTL8ZJ",
@@ -35,7 +35,7 @@
     "cover": "/assets/covers/the-county-fair.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "A Traveling Midway. A Summer Romance. A Choice Between Leaving and Staying.",
@@ -46,7 +46,7 @@
       "BACK CLOSING": "Leaving is easy. Choosing is the hard part."
     },
     "pages": 284,
-    "source_art": "book02/images-print/cover-front.png",
+    "source_art": "book02/kdp-export/the-county-fair-cover-front.jpg",
     "source_copy": "book02/images-print/cover-copy.txt",
     "group": "historical",
     "kindle": "https://www.amazon.com/dp/B0HKC7HDKW",
@@ -64,7 +64,7 @@
     "cover": "/assets/covers/the-winter-mail.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "A Lost Letter. A Woman Presumed Dead. A Secret He Has No Right to Open.",
@@ -75,7 +75,7 @@
       "BACK CLOSING": "The route gives him every clue. It gives him no permission."
     },
     "pages": 255,
-    "source_art": "book03/images-print/cover-front.png",
+    "source_art": "book03/kdp-export/the-winter-mail-cover-front.jpg",
     "source_copy": "book03/images-print/cover-copy.txt",
     "group": "historical",
     "kindle": "https://www.amazon.com/dp/B0HKW9WCCT",
@@ -93,7 +93,7 @@
     "cover": "/assets/covers/the-flood-line.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "A City Underwater. Two Homes in Danger. One Choice That Cannot Be Undone.",
@@ -104,7 +104,7 @@
       "BACK CLOSING": "The river will fall. What he owes will remain."
     },
     "pages": 253,
-    "source_art": "book04/images-print/cover-front.png",
+    "source_art": "book04/kdp-export/the-flood-line-cover-front.jpg",
     "source_copy": "book04/images-print/cover-copy.txt",
     "group": "historical",
     "kindle": "https://www.amazon.com/dp/B0HLSS4GQW",
@@ -122,7 +122,7 @@
     "cover": "/assets/covers/the-locksmith.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "Two Unauthorized Rekeys. One Familiar Method. Access No One Had the Right to Use.",
@@ -133,7 +133,7 @@
       "BACK CLOSING": "The lock did not fail. The permission did."
     },
     "pages": 252,
-    "source_art": "book05/images-print/cover-front.png",
+    "source_art": "book05/kdp-export/the-locksmith-cover-front.jpg",
     "source_copy": "book05/images-print/cover-copy.txt",
     "group": "mystery",
     "kindle": "https://www.amazon.com/dp/B0HLSYQP3W",
@@ -151,7 +151,7 @@
     "cover": "/assets/covers/the-night-clerk.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "A False Name. A Warm Engine. A Guest Who Is Not Who He Claims.",
@@ -162,7 +162,7 @@
       "BACK CLOSING": "The room was empty. The record was not."
     },
     "pages": 254,
-    "source_art": "book06/images-print/cover-front.png",
+    "source_art": "book06/kdp-export/the-night-clerk-cover-front.jpg",
     "source_copy": "book06/images-print/cover-copy.txt",
     "group": "mystery",
     "kindle": "https://www.amazon.com/dp/B0HNDG9T75",
@@ -180,7 +180,7 @@
     "cover": "/assets/covers/the-inspection.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "Twenty-Four Units. A Door Marked Twenty-Five. Measurements That Refuse to Agree.",
@@ -191,7 +191,7 @@
       "BACK CLOSING": "A person matters more than the plan."
     },
     "pages": 257,
-    "source_art": "book07/images-print/cover-front.png",
+    "source_art": "book07/kdp-export/the-inspection-cover-front.jpg",
     "source_copy": "book07/images-print/cover-copy.txt",
     "group": "quiet-horror",
     "kindle": "https://www.amazon.com/dp/B0H3G62Y88",
@@ -209,7 +209,7 @@
     "cover": "/assets/covers/the-jury-room.webp",
     "size": [
       1280,
-      2048
+      1976
     ],
     "copy": {
       "FRONT TAGLINE": "A Locked Cabinet. A Blank Access Log. An Exhibit That Keeps Moving.",
@@ -220,7 +220,7 @@
       "BACK CLOSING": "What isn't recorded can still change everything."
     },
     "pages": 167,
-    "source_art": "book08/images-print/cover-front.png",
+    "source_art": "book08/kdp-export/the-jury-room-cover-front.jpg",
     "source_copy": "book08/images-print/cover-copy.txt",
     "group": "mystery",
     "kindle": null,

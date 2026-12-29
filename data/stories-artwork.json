@@ -1,5 +1,5 @@
 {
-  "source": "C:\\SEERTheSeries",
+  "source": "C:\\SeerPress\\SEERSTORIES",
   "refreshed_on": "2026-11-30",
   "books": [
     {
@@ -8,13 +8,13 @@
       "cover": "/assets/covers/the-river-run.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-river-run.webp",
-      "source_cover": "book01/images-print/cover-front.png",
-      "source_cover_sha256": "3549dff0cf22f7b9c071aeca256a9ef14af38bae05b278b84057d1b65326af49",
-      "source_art": "book01/images-print/background-concept-03-master.png",
-      "source_art_sha256": "3b6646734a6d380ccfcca7cba03668b154340beb5f40e2ecd04f4c321bdbabe2",
+      "source_cover": "book01/kdp-export/the-river-run-cover-front.jpg",
+      "source_cover_sha256": "6d549ee96170944332f41fdc594ee0b65ee33e84c1a387d14e6cf690eb9bfe66",
+      "source_art": "book01/images-print/background.png",
+      "source_art_sha256": "ff9df53b583bc48d4cb277bec7d1275721e65f415ffb7f721bd92991dd8d151e",
       "source_copy": "book01/images-print/cover-copy.txt",
       "source_copy_sha256": "c40507204ded63aef0d5c42b48555a253f104d6c627d5184be456279200be3a2",
       "accent": "#d97839",
@@ -26,13 +26,13 @@
       "cover": "/assets/covers/the-county-fair.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-county-fair.webp",
-      "source_cover": "book02/images-print/cover-front.png",
-      "source_cover_sha256": "6b62db765439cfef4f9b00ca9284c24e35bb49c8e702c6471a86d9fe5c99f9da",
-      "source_art": "book02/images-print/background-concept-03-master.png",
-      "source_art_sha256": "880793b3528074d80e24ea4b9ab37c78306d2d301c6cbfab88c77bc2c4d9a4ec",
+      "source_cover": "book02/kdp-export/the-county-fair-cover-front.jpg",
+      "source_cover_sha256": "013491dea8d52b4b7f55da622d3496bd962164ee83e4a01ae975c52b6ab5af4d",
+      "source_art": "book02/images-print/background.png",
+      "source_art_sha256": "f82912228b098642923887b147fc4cf2450f172147b6b0f2655d2e65930430bf",
       "source_copy": "book02/images-print/cover-copy.txt",
       "source_copy_sha256": "2f399e190e46b31cc5e91212266d0d3d8a707eed10a324bf44fd440c3b0914d3",
       "accent": "#942f24",
@@ -44,13 +44,13 @@
       "cover": "/assets/covers/the-winter-mail.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-winter-mail.webp",
-      "source_cover": "book03/images-print/cover-front.png",
-      "source_cover_sha256": "ef6f5bfc3e870eda471546dac2bd2c7621c446198adfde81baff81968ffde8fd",
-      "source_art": "book03/images-print/background-concept-03-master.png",
-      "source_art_sha256": "6e54b2034da15a6bc5cb451b72bf280fa94f1d9f02f2bfbdf4f664de016341e0",
+      "source_cover": "book03/kdp-export/the-winter-mail-cover-front.jpg",
+      "source_cover_sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "source_art": "book03/images-print/background.png",
+      "source_art_sha256": "b4f1e77f88ffef8cccac20c027974847ae157815471c8c547844c9ee04d4f805",
       "source_copy": "book03/images-print/cover-copy.txt",
       "source_copy_sha256": "5d4ef2ed7a0ce0462009762825fbca2d2261e75e37803643a88175438f1d4568",
       "accent": "#8e372d",
@@ -62,13 +62,13 @@
       "cover": "/assets/covers/the-flood-line.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-flood-line.webp",
-      "source_cover": "book04/images-print/cover-front.png",
-      "source_cover_sha256": "b919862b396726270a8fb5f5edc4e6e6d627111ca233479bf088b873755f27dc",
-      "source_art": "book04/images-print/background-concept-03-master.png",
-      "source_art_sha256": "27be51f5613b2a0fe8cddff55ec18e26d4829990864ce3df074163373055e36c",
+      "source_cover": "book04/kdp-export/the-flood-line-cover-front.jpg",
+      "source_cover_sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "source_art": "book04/images-print/background.png",
+      "source_art_sha256": "384c58b50fb09854713c72e58f8209ace1459070feb5d935df0c05f02238b0af",
       "source_copy": "book04/images-print/cover-copy.txt",
       "source_copy_sha256": "1c7acc3650037ebe55c7d691c94b7804f14fe8b244ebbcd6f76ca845e8f2e705",
       "accent": "#e18f4f",
@@ -80,13 +80,13 @@
       "cover": "/assets/covers/the-locksmith.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-locksmith.webp",
-      "source_cover": "book05/images-print/cover-front.png",
-      "source_cover_sha256": "0e5fa2088ca3f35f73a022988c5fbba69e29df75e06c71c40ecfcf0b4ba21c76",
-      "source_art": "book05/images-print/background-concept-03-master.png",
-      "source_art_sha256": "b2451605f9902fd705a961a0069e6e907a0ad8abe9305d6edcc5538183878f48",
+      "source_cover": "book05/kdp-export/the-locksmith-cover-front.jpg",
+      "source_cover_sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "source_art": "book05/images-print/background.png",
+      "source_art_sha256": "4c91c1193bb3a97e186fc7bbf821a85b264f8f7347b313981d289b1ebd281184",
       "source_copy": "book05/images-print/cover-copy.txt",
       "source_copy_sha256": "aee9c05b7c0d29ae29a52b455ce8cec812796af4761d2d9f8a42944ef1626c5e",
       "accent": "#dca94d",
@@ -98,13 +98,13 @@
       "cover": "/assets/covers/the-night-clerk.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-night-clerk.webp",
-      "source_cover": "book06/images-print/cover-front.png",
-      "source_cover_sha256": "98b62a3a3dcedd97f969a56db55f3d274ca8829f634a9e8b7a4a51190361a8a3",
-      "source_art": "book06/images-print/background-concept-03-master.png",
-      "source_art_sha256": "42c1bb36670e303af9c7840813ec9c34dea75c84603b20d2451e5dee1394e2f3",
+      "source_cover": "book06/kdp-export/the-night-clerk-cover-front.jpg",
+      "source_cover_sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "source_art": "book06/images-print/background.png",
+      "source_art_sha256": "58a88ce5d0ffb8f3b777b6e8cf523c5419eb63ad6a79ba5a770ea47830259b7c",
       "source_copy": "book06/images-print/cover-copy.txt",
       "source_copy_sha256": "190882a7fc9a139f9a8ed7fdee8524406653ccca2ab3c6e8bf84e3fe8857bc39",
       "accent": "#e98368",
@@ -116,13 +116,13 @@
       "cover": "/assets/covers/the-inspection.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-inspection.webp",
-      "source_cover": "book07/images-print/cover-front.png",
-      "source_cover_sha256": "69a0518e16a85dbd6fa91716c5c8f7f491f6e54d0b373c112f14111712afc40b",
-      "source_art": "book07/images-print/background-concept-03-master.png",
-      "source_art_sha256": "d52453640392069ea2a2dd40d89f552db48b457425d74613967025d213a23f37",
+      "source_cover": "book07/kdp-export/the-inspection-cover-front.jpg",
+      "source_cover_sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "source_art": "book07/images-print/background.png",
+      "source_art_sha256": "de895423f610a5043866c5d86710ee363aee04a274bde517e329c847973fe155",
       "source_copy": "book07/images-print/cover-copy.txt",
       "source_copy_sha256": "d417adcd8744a23c786fefc6c1c60edd2f7f05f67ba7163aced0000a6d220ccc",
       "accent": "#7b581b",
@@ -134,13 +134,13 @@
       "cover": "/assets/covers/the-jury-room.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
       "artwork": "/assets/scenes/the-jury-room.webp",
-      "source_cover": "book08/images-print/cover-front.png",
-      "source_cover_sha256": "d9a2996e9ba4dc401ec6a29b9c7c4881c519ab8af054c088c8455842be78032f",
-      "source_art": "book08/images-print/background-concept-03-master.png",
-      "source_art_sha256": "2f5a868907811e2448b7f476aeb5c4e85fb90f731b8b398c4198f194bfc86045",
+      "source_cover": "book08/kdp-export/the-jury-room-cover-front.jpg",
+      "source_cover_sha256": "7a705480433ecca7031491189852e162741e209ca9761c52514641a2bd4c0c0e",
+      "source_art": "book08/images-print/background.png",
+      "source_art_sha256": "b5d5bd18372c42782b0bb9e56a2b8d7dd00fd6ba928adbdaf43f997c622c19c3",
       "source_copy": "book08/images-print/cover-copy.txt",
       "source_copy_sha256": "79e9ffe1b7d0139f8bf8d45bad603bed84dec4b3a01d4aeedbcf751c859f9c5f",
       "accent": "#dd9375",

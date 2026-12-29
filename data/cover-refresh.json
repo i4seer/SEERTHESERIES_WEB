@@ -1,0 +1,368 @@
+{
+  "refreshed_at": "2026-12-29T10:09:02.764926-05:00",
+  "source": "C:\\SeerPress\\SEERSTORIES",
+  "series": "seer-stories",
+  "updated_books": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "retained_books_without_new_exports": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22
+  ],
+  "assets": [
+    {
+      "book": 2,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book02\\kdp-export\\the-county-fair-cover-front.jpg",
+      "source_sha256": "013491dea8d52b4b7f55da622d3496bd962164ee83e4a01ae975c52b6ab5af4d",
+      "asset": "assets/covers/the-county-fair.jpg",
+      "sha256": "013491dea8d52b4b7f55da622d3496bd962164ee83e4a01ae975c52b6ab5af4d",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book02\\kdp-export\\the-county-fair-cover-front.jpg",
+      "source_sha256": "013491dea8d52b4b7f55da622d3496bd962164ee83e4a01ae975c52b6ab5af4d",
+      "asset": "assets/covers/the-county-fair.webp",
+      "sha256": "1e4d1ce724c5e066cbbafd80b2f60b1bcaef62ce57a54ce5f7a5428c1a9fa6be",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book04\\kdp-export\\the-flood-line-cover-front.jpg",
+      "source_sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "asset": "assets/covers/the-flood-line.jpg",
+      "sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book04\\kdp-export\\the-flood-line-cover-front.jpg",
+      "source_sha256": "68606bb37d28d4720717665d2b934b59a4f5861053c4a5961bd1877fec8591b8",
+      "asset": "assets/covers/the-flood-line.webp",
+      "sha256": "f65cd8c1823dcb33292be7800e23dde7bf7c7dcb3d86d18dfe4e9ba9f56603a7",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book07\\kdp-export\\the-inspection-cover-front.jpg",
+      "source_sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "asset": "assets/covers/the-inspection.jpg",
+      "sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book07\\kdp-export\\the-inspection-cover-front.jpg",
+      "source_sha256": "4a879fe20388b0ad32b7f5fee6327ccda6f69970a96d95b40e1c0ce4d94906da",
+      "asset": "assets/covers/the-inspection.webp",
+      "sha256": "fa4b56af551c9d222716899b96dd25a0c1aeb11f5db1fe44c7762dd401a22aca",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 8,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book08\\kdp-export\\the-jury-room-cover-front.jpg",
+      "source_sha256": "7a705480433ecca7031491189852e162741e209ca9761c52514641a2bd4c0c0e",
+      "asset": "assets/covers/the-jury-room.jpg",
+      "sha256": "7a705480433ecca7031491189852e162741e209ca9761c52514641a2bd4c0c0e",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 8,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book08\\kdp-export\\the-jury-room-cover-front.jpg",
+      "source_sha256": "7a705480433ecca7031491189852e162741e209ca9761c52514641a2bd4c0c0e",
+      "asset": "assets/covers/the-jury-room.webp",
+      "sha256": "774ca1f3712964e20f321dca5a066e668284ee83308689ca45902b4c72f63a1f",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book05\\kdp-export\\the-locksmith-cover-front.jpg",
+      "source_sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "asset": "assets/covers/the-locksmith.jpg",
+      "sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book05\\kdp-export\\the-locksmith-cover-front.jpg",
+      "source_sha256": "811682df486e64629db5c9d8b800e87a6c4b8773ca41d89f86cc647d669cc89e",
+      "asset": "assets/covers/the-locksmith.webp",
+      "sha256": "8e27306dbaa641bce26a531777751c0fce0796cd5e91381860e913e75673d39d",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book06\\kdp-export\\the-night-clerk-cover-front.jpg",
+      "source_sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "asset": "assets/covers/the-night-clerk.jpg",
+      "sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book06\\kdp-export\\the-night-clerk-cover-front.jpg",
+      "source_sha256": "86e6346d5bf08575017bc53ba0eb0cc03c2e366b0903e42073df10bb42e45f9e",
+      "asset": "assets/covers/the-night-clerk.webp",
+      "sha256": "d624a36f7e62d705a53b55c9fa788a3f7417e2b4e06fe7c92494d9ee47393d51",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\kdp-export\\the-river-run-cover-front.jpg",
+      "source_sha256": "6d549ee96170944332f41fdc594ee0b65ee33e84c1a387d14e6cf690eb9bfe66",
+      "asset": "assets/covers/the-river-run.jpg",
+      "sha256": "6d549ee96170944332f41fdc594ee0b65ee33e84c1a387d14e6cf690eb9bfe66",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\kdp-export\\the-river-run-cover-front.jpg",
+      "source_sha256": "6d549ee96170944332f41fdc594ee0b65ee33e84c1a387d14e6cf690eb9bfe66",
+      "asset": "assets/covers/the-river-run.webp",
+      "sha256": "d144fee12a478237131d7eb4a39e4d20cd9c47425c212c54181fc9bc8bc2f744",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book03\\kdp-export\\the-winter-mail-cover-front.jpg",
+      "source_sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "asset": "assets/covers/the-winter-mail.jpg",
+      "sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book03\\kdp-export\\the-winter-mail-cover-front.jpg",
+      "source_sha256": "fe123789bc2a9612b7d5ce6ccd8fcfd0aa9655751dbcee3ad157c5cf0b325a4e",
+      "asset": "assets/covers/the-winter-mail.webp",
+      "sha256": "5f14db10316e12b59b0753841d74397e75c9895f7ebd8b2a842a55fe3c69025b",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\images-print\\background.png",
+      "source_sha256": "ff9df53b583bc48d4cb277bec7d1275721e65f415ffb7f721bd92991dd8d151e",
+      "asset": "assets/hero-river.webp",
+      "sha256": "17f5b8c45a6b82d7cfbe5efa07ce4a80f76c308c93c7ecf2fe5f2a018d4e2e40",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book02\\images-print\\background.png",
+      "source_sha256": "f82912228b098642923887b147fc4cf2450f172147b6b0f2655d2e65930430bf",
+      "asset": "assets/scenes/the-county-fair.webp",
+      "sha256": "7edae71192d701d410e807853c7c0857db20d1e5d7d2595588792705001dcdf8",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book04\\images-print\\background.png",
+      "source_sha256": "384c58b50fb09854713c72e58f8209ace1459070feb5d935df0c05f02238b0af",
+      "asset": "assets/scenes/the-flood-line.webp",
+      "sha256": "8bda2e494c4ec3d3f93c420721382ed6e259cf48056a84ba8b116124e8662ce2",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 7,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book07\\images-print\\background.png",
+      "source_sha256": "de895423f610a5043866c5d86710ee363aee04a274bde517e329c847973fe155",
+      "asset": "assets/scenes/the-inspection.webp",
+      "sha256": "6628713b4f08b4e069fa0a3f2ba133d462f95c708e40fc91e17ceb0a1263728a",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 8,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book08\\images-print\\background.png",
+      "source_sha256": "b5d5bd18372c42782b0bb9e56a2b8d7dd00fd6ba928adbdaf43f997c622c19c3",
+      "asset": "assets/scenes/the-jury-room.webp",
+      "sha256": "892dc87768dc63209ea2af3335514524ff82dff6539a3e314676264a445db893",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book05\\images-print\\background.png",
+      "source_sha256": "4c91c1193bb3a97e186fc7bbf821a85b264f8f7347b313981d289b1ebd281184",
+      "asset": "assets/scenes/the-locksmith.webp",
+      "sha256": "f14e0612b046ac4c72926678aae3ee86bcdbef062382fd5118e340dfa3035cca",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book06\\images-print\\background.png",
+      "source_sha256": "58a88ce5d0ffb8f3b777b6e8cf523c5419eb63ad6a79ba5a770ea47830259b7c",
+      "asset": "assets/scenes/the-night-clerk.webp",
+      "sha256": "828da3fa0f6d8979d2a9bda8b8a52eeed6158c766b3330f4a8d7f1453ca518aa",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\images-print\\background.png",
+      "source_sha256": "ff9df53b583bc48d4cb277bec7d1275721e65f415ffb7f721bd92991dd8d151e",
+      "asset": "assets/scenes/the-river-run.webp",
+      "sha256": "17f5b8c45a6b82d7cfbe5efa07ce4a80f76c308c93c7ecf2fe5f2a018d4e2e40",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book03\\images-print\\background.png",
+      "source_sha256": "b4f1e77f88ffef8cccac20c027974847ae157815471c8c547844c9ee04d4f805",
+      "asset": "assets/scenes/the-winter-mail.webp",
+      "sha256": "4fc27c6999ace6c79e50cca3965d69605d15d3238192bcd837a47f2e12eba4c9",
+      "size": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\kdp-export\\the-river-run-cover-front.jpg",
+      "source_sha256": "6d549ee96170944332f41fdc594ee0b65ee33e84c1a387d14e6cf690eb9bfe66",
+      "asset": "assets/seer-collections/covers/seer-stories.webp",
+      "sha256": "0d67ac2736ba87273d7d978d56a46419c7edb4d6e8e95d4206ba81ebeecb4d64",
+      "size": [
+        400,
+        618
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\images-print\\background.png",
+      "source_sha256": "ff9df53b583bc48d4cb277bec7d1275721e65f415ffb7f721bd92991dd8d151e",
+      "asset": "assets/seer-collections/seer-stories-20261022.webp",
+      "sha256": "d3fae3746ec4e971b4bfed1d51099464dced7f9f45ab91f52b6f9eeb3872e642",
+      "size": [
+        1672,
+        941
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERSTORIES\\book01\\images-print\\background.png",
+      "source_sha256": "ff9df53b583bc48d4cb277bec7d1275721e65f415ffb7f721bd92991dd8d151e",
+      "asset": "assets/seer-collections/seer-stories-20261026.webp",
+      "sha256": "17f5b8c45a6b82d7cfbe5efa07ce4a80f76c308c93c7ecf2fe5f2a018d4e2e40",
+      "size": [
+        1600,
+        1000
+      ]
+    }
+  ]
+}
